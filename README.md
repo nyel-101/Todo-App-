@@ -4,6 +4,7 @@ I create a Simple Todo app Crud Fucntionality using flutter
 
 ## Project Structure
 
+- `README.md`
 - `assets/`
 - `lib/`
 
